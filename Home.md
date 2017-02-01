@@ -17,3 +17,9 @@
 -optimisation des vitesses d'execution du code
 
 ## But Final ? => créer un programme complet qui permet d'afficher de nombreuses fractales, et peut-être même en créer ?? ###
+
+
+#Bibliographie / sources
+
+###Approche de la récursivité
+http://blog.univ-reunion.fr/academieisn/files/2013/10/fractal_01.pdf
