@@ -16,10 +16,13 @@
 -Architecture d'un code 
 -optimisation des vitesses d'execution du code
 
-## But Final ? => créer un programme complet qui permet d'afficher de nombreuses fractales, et peut-être même en créer ?? ###
+## But Final ? => créer un programme complet qui permet d'afficher de nombreuses fractales, et peut-être même d'en créer ??? Notamment en changeant certains paramètres ###
 
 
 #Bibliographie / sources
 
 ###Approche de la récursivité
 http://blog.univ-reunion.fr/academieisn/files/2013/10/fractal_01.pdf
+
+###Dessin d'un fougère
+http://www.mathcurve.com/fractals/fougere/fougere.shtml
