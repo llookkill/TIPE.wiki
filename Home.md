@@ -28,5 +28,5 @@ http://blog.univ-reunion.fr/academieisn/files/2013/10/fractal_01.pdf
 http://www.mathcurve.com/fractals/fougere/fougere.shtml
 
 ###Quelques fractales
-##voir branche programme principal, programme flocon de koch
+####voir branche programme principal, programme flocon de koch
 http://www.lespritsorcier.org/blogs-membres/module-turtle-de-python/
