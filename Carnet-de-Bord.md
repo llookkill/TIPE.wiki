@@ -1,0 +1,1 @@
+création d'un programme qui permet de modéliser des fractales de l'ensemble de julia 
